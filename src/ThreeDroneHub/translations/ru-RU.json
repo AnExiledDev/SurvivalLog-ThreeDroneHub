@@ -1,0 +1,29 @@
+{
+  "format": 1,
+  "language": "ru-RU",
+  "name": "Русский",
+  "author": "Exiled",
+  "machine": true,
+  "entries": {
+    "ThreeDroneHub.about.Name": {
+      "en": "Three Drone Hub",
+      "zh": "三机位无人机中控台",
+      "text": "Three Drone Hub"
+    },
+    "ThreeDroneHub.about.Description": {
+      "en": "Brings back the old Drone Control Hub with three pads in saves on the Winter Rules. The Abandoned School has a second Abandoned Drone again, so you can fill all three.",
+      "zh": "在冬季规则的存档中恢复有三个机位的旧版无人机中控台。废弃学校里重新有第二架废弃无人机，三个机位都能用上。",
+      "text": "Возвращает прежний центр управления дронами с тремя площадками в сохранениях с зимними правилами. В заброшенной школе снова есть второй сломанный дрон, так что можно занять все три."
+    },
+    "ThreeDroneHub.config.Hub.ThreePads": {
+      "en": "When true, the Drone Control Hub is the old one with three pads. When false, it has two pads. Only changes saves on the Winter Rules, since the hub always has three pads on the Autumn Rules. Takes effect the next time a save or a place loads.",
+      "zh": "设为 true 时，无人机中控台恢复为有三个机位的旧版。设为 false 时为两个机位。只影响冬季规则的存档，秋季规则的中控台一直是三个机位。下次读档或进入地点时生效。",
+      "text": "Если true, у центра управления дронами прежняя модель с тремя площадками. Если false, площадок две. Меняются только сохранения с зимними правилами, ведь с осенними площадок всегда три. Вступает в силу при следующей загрузке сохранения или локации."
+    },
+    "ThreeDroneHub.config.Drones.SecondSchoolDrone": {
+      "en": "When true, the Abandoned School has a second Abandoned Drone, like it did before the Winter update. It is in a Junk Box there, once per loop. You need it to fill the third pad. Only changes saves on the Winter Rules. Takes effect the next time you go to the school.",
+      "zh": "设为 true 时，废弃学校里会有第二架废弃无人机，和冬季更新之前一样。它在那里的一个杂物箱中，每次轮回一架。要用上第三个机位就需要它。只影响冬季规则的存档。下次前往学校时生效。",
+      "text": "Если true, в заброшенной школе есть второй сломанный дрон, как до зимнего обновления. Он лежит там в ящике с хламом, по одному за цикл. Он нужен, чтобы занять третью площадку. Меняются только сохранения с зимними правилами. Вступает в силу при следующем походе в школу."
+    }
+  }
+}
