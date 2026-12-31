@@ -12,7 +12,7 @@ The Winter update cut the Drone Control Hub from three pads to two in saves on t
 
 Saves on the Autumn Rules already have the old hub and both drones, so the mod changes nothing there.
 
-The settings are explained in English and Simplified Chinese. On Mod Manager's Mods screen, they show in English, Chinese, Korean, Japanese, Russian and French. Korean, Japanese, Russian and French are machine translations and need Exiled's Toolkit 0.47.0 or later. The game has no French pack, so to get French, pick it in the Toolkit's `Language` setting.
+The settings are explained in English and Simplified Chinese. On Mod Manager's Mods screen, they show in English, Chinese, Korean, Japanese, Russian, French and Spanish. Korean, Japanese, Russian, French and Spanish are machine translations and need Exiled's Toolkit 0.47.0 or later (0.53.1 for Spanish). The game has no French pack, so to get French, pick it in the Toolkit's `Language` setting.
 
 ## Requirements
 
@@ -43,7 +43,7 @@ Settings live in `BepInEx\config\com.dev.survivallog.threedronehub.cfg`, created
 
 Built against BepInEx `6.0.0-be.788`.
 
-Check `BepInEx\LogOutput.log` for `===== Three Drone Hub 0.1.0 started`. When a Winter save loads, it says `the Drone Control Hub has three pads`. On your first visit to the Abandoned School in a loop, it says `put the second Abandoned Drone in the Abandoned School`.
+Check `BepInEx\LogOutput.log` for `===== Three Drone Hub 0.1.1 started`. When a Winter save loads, it says `the Drone Control Hub has three pads`. On your first visit to the Abandoned School in a loop, it says `put the second Abandoned Drone in the Abandoned School`.
 
 ## Feedback and bug reports
 

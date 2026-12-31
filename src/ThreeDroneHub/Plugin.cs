@@ -12,7 +12,7 @@ namespace ThreeDroneHub;
 public sealed class Plugin : BasePlugin
 {
     private const string Guid = "com.dev.survivallog.threedronehub";
-    private const string Version = "0.1.0";
+    private const string Version = "0.1.1";
     private const string ToolkitGuid = "com.dev.survivallog.exiledtoolkit";
 
     public override void Load()
